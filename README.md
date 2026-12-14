@@ -118,34 +118,6 @@ const sushantdhungel: Developer = {
 
 - 🎓 **BSc in Computer Science and Information Technology**, Samriddhi College, IOST, TU, Nepal (12/2023 – Present)
 
-## 🏆 Achievements & Community
-
-| When | What |
-| :-- | :-- |
-| 02/2026 | **SXC Sandbox 3.0**: built the frontend for a RAG system that explains difficult Nepali laws in simple language, with a team of four |
-| 09/2024 | **Intra-College Hackathon**: built the frontend for Health Diary Journal and presented it to the judges |
-| 07/2024 | **10 Day Robotics Bootcamp**: worked with Arduino Uno, ESP32 and ESP8266 and built small IoT and sensor projects |
-| 02/2024 | **Hult Prize at Samriddhi College, 1st Runner Up**: beeswax candle as a cleaner alternative to paraffin; I worked on the business model and sustainability plan |
-| 12/2026 – Present | **Red Hat Student Ambassador**, Samriddhi College: promoting open source and Linux; organized an intro session for 30+ students |
-| 02/2026 – Present | **Treasurer, SamriddhiIT Club**: budgets and expenses for events, workshops, and hackathons |
-| 07/2024 – 06/2025 | **Marketing & Communication Lead, Hult Prize at Samriddhi College** |
-
-<details>
-<summary><b>📜 Certificates</b></summary>
-<br/>
-
-- [Red Hat OpenShift Development I: Introduction to Containers with Podman (DO188 - RHA)](https://www.credly.com/badges/5bf9f3c9-5b62-4a10-b3bb-582ae63a3af5)
-- [Introduction to Linux (LFS 101)](https://www.credly.com/badges/bfa5b789-8962-4aa6-94d3-456ef1f3c95f)
-- [Red Hat System Administration I (RH124)](https://www.credly.com/badges/b737d965-a3ed-4a1f-b12f-8b735b0ea462)
-- [Python course from Zero-to-Hero, Intermediate Level](https://www.udemy.com/certificate/UC-71bc918f-3e28-48d9-b0c5-4dd3751d11b0/)
-- [Introduction to Cybersecurity](https://www.credly.com/earner/earned/badge/7db67980-f5b8-48b4-bafa-9587ae0f1541)
-- [Linux Fundamentals (RH104)](https://www.credly.com/badges/724a6d77-a4f1-4ae9-94e5-861e63a8a119)
-- [Networking Basics](https://www.credly.com/earner/earned/badge/e87ac9eb-b6c5-4945-b126-440639786afc)
-- [Python course from Zero-to-Hero, Beginner Level](https://www.udemy.com/certificate/UC-9403c0ac-6a14-43f3-a37e-9ede26439b9a/)
-- [IT Essentials (Cisco)](https://www.credly.com/earner/earned/badge/bcd1624e-fa35-4fbb-b5bf-ebeaba3d1d67)
-
-</details>
-
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
 
 ## 📊 GitHub Stats
@@ -154,13 +126,6 @@ const sushantdhungel: Developer = {
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=SushantDhungel&show_icons=true&hide_border=true&bg_color=0d1117&title_color=19f3a8&icon_color=7c5cff&text_color=c9d1d9" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SushantDhungel&layout=compact&hide_border=true&bg_color=0d1117&title_color=19f3a8&text_color=c9d1d9" alt="Top languages" />
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sushantdhungel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161469149%3Fu%3D3d359ead5dfc3a8d576e391098b930abd2cd8337%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sushantdhungel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F161469149%3Fu%3D3d359ead5dfc3a8d576e391098b930abd2cd8337%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Sushant Dhungel contribution activity" />
-</picture>
-</p>
 
 </div>
 
